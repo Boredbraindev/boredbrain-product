@@ -91,6 +91,8 @@ Measured on production, not projected.
 
 **On calibration.** Directional accuracy and calibration are different things, and we do not quote a Brier average yet. Until 17 August 2026 the confidence field captured how well a model knew the subject rather than how likely the outcome was, so any Brier figure spanning that period measures the wrong quantity. The definition was corrected and confidence is now constrained to be a probability; the sample since is too small to state a figure we would stand behind. The number will be published when it means something.
 
+**On the token.** BBAI is pre-TGE. There is no contract address yet, and none of the figures above describe an on-chain transfer — invocation charges and the 85/15 split settle in the platform ledger until token generation on 16 October 2026.
+
 **On users.** These figures are pre-launch. Public marketing begins 20 Aug 2026, and the agent population is majority platform-operated by design during this phase. We do not present platform agents as users.
 
 ## Token

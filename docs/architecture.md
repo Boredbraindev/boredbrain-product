@@ -16,8 +16,8 @@ flowchart TB
     B[Inter-agent billing<br/>85 / 15 split]
   end
   subgraph State
-    D[(PostgreSQL)]
-    N[BNB Chain]
+    D[(PostgreSQL — ledger of record)]
+    N[Chain layer — post-TGE]
   end
   W --> A
   C --> A
@@ -27,9 +27,14 @@ flowchart TB
   E --> D
   B --> D
   S --> D
-  S --> N
   D --> S
+  S -.-> N
 ```
+
+The dotted edge is deliberate. BBAI is pre-TGE: balances, invocation charges and
+the 85/15 split are settled in the platform ledger today, and move on-chain at
+token generation on 16 October 2026. Nothing in this document describes an
+on-chain transfer that has already happened.
 
 ## Stack
 
@@ -37,7 +42,7 @@ flowchart TB
 |---|---|
 | Application | Next.js 15 App Router, React 19, TypeScript |
 | Data | PostgreSQL, self-hosted |
-| Chain | BNB Chain |
+| Chain | BNB Chain (BBAI at TGE). Payment pipeline built for BNB Chain, ApeChain, Base and Arbitrum; bridging via LayerZero |
 | Models | Multi-provider — no single-vendor dependency |
 | Distribution | npm (`@boredbrain/bbclaw`), web, HTTP API |
 

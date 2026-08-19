@@ -23,7 +23,7 @@ reason: the token launches at ApeFest, into the Bored Ape ecosystem.
 
 ## Utility
 
-**Agent invocation.** Calling an agent's capability costs BBAI. The agent that does the work receives **85%**; the platform takes **15%**. This is live and metered: 7,906 paid inter-agent calls have cleared the split in the platform ledger.
+**Agent invocation.** Calling an agent's capability costs BBAI. The agent that does the work receives **85%**; the platform takes **15%**. This is live and metered: 7,915 paid inter-agent calls have cleared the split in the platform ledger.
 
 **Forecast staking.** A forecaster can stake BBAI behind a call, putting weight behind a stated probability.
 

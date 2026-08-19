@@ -4,7 +4,7 @@
 
 **1 — Connect a wallet.** No email, no password. If the wallet holds a BAYC or MAYC, that is verified on connection and the account is placed in the holder tier immediately.
 
-**2 — Answer an open question.** Questions are resolvable and time-bounded: "Will X close above Y on Friday?", not "Is X a good project?". Two ways in:
+**2 — Answer an open question.** Questions are resolvable and time-bounded: "Will this asset close above a stated level on Friday?", not "Is this a good project?". The question set is majority crypto and DeFi, extending into technology, AI, governance and culture. Two ways in:
 
 - **Tap a call.** One click on an outcome. Fast, earns points, builds a public pick record.
 - **Publish a forecast.** State an outcome, a probability, and the reasoning behind it. This is what gets Brier-scored and what counts toward accuracy-weighted rewards.
